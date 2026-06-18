@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SkyWay - Đặt vé máy bay</title>
+</head>
+
+<body>
+
+    <h1>SkyWay - Hệ thống đặt vé máy bay</h1>
+
+    <h2>Đặt vé máy bay</h2>
+
+    <form action="/booking" method="post">
+        <fieldset>
+            <legend>Thông tin khách hàng</legend>
+
+            <p>
+                <label for="fullname">Họ và tên:</label><br>
+                <input type="text" id="fullname" name="fullname" required>
+            </p>
+
+            <p>
+                <label for="phone">Số điện thoại:</label><br>
+                <input type="tel" id="phone" name="phone" required>
+            </p>
+
+            <p>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <p>
+                <label>Giới tính:</label><br>
+
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Nam</label>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Nữ</label>
+
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">Khác</label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Thông tin chuyến bay</legend>
+
+            <p>
+                <label for="flight-date">Ngày bay:</label><br>
+                <input type="date" id="flight-date" name="flight-date" required>
+            </p>
+
+            <p>
+                <label for="flight">Chọn chuyến bay:</label><br>
+                <select id="flight" name="flight" required>
+                    <option value="">-- Chọn chuyến bay --</option>
+                    <option value="VN123">VN123 - Hà Nội → TP.HCM</option>
+                    <option value="VJ456">VJ456 - Hà Nội → Đà Nẵng</option>
+                    <option value="QH789">QH789 - TP.HCM → Phú Quốc</option>
+                    <option value="VN888">VN888 - Đà Nẵng → Hà Nội</option>
+                    <option value="BL321">BL321 - TP.HCM → Nha Trang</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="seat-class">Hạng ghế:</label><br>
+                <select id="seat-class" name="seat-class" required>
+                    <option value="">-- Chọn hạng ghế --</option>
+                    <option value="economy">Phổ thông</option>
+                    <option value="premium">Phổ thông đặc biệt</option>
+                    <option value="business">Thương gia</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Gửi thông tin đặt vé</button>
+            <button type="reset">Làm lại</button>
+        </p>
+    </form>
+
+    <hr>
+
+    <h2>Lịch bay hôm nay</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Mã chuyến</th>
+                <th>Điểm đi - Điểm đến</th>
+                <th>Thời gian</th>
+                <th>Tình trạng</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>VN123</td>
+                <td>Hà Nội - TP.HCM</td>
+                <td rowspan="2">08:00</td>
+                <td>Đang mở bán</td>
+            </tr>
+
+            <tr>
+                <td>VJ456</td>
+                <td>Hà Nội - Đà Nẵng</td>
+                <td>Còn vé</td>
+            </tr>
+
+            <tr>
+                <td>QH789</td>
+                <td>TP.HCM - Phú Quốc</td>
+                <td>10:30</td>
+                <td>Đang mở bán</td>
+            </tr>
+
+            <tr>
+                <td>VN888</td>
+                <td colspan="3">Chuyến bay Đà Nẵng - Hà Nội lúc 13:00 ĐÃ HỦY</td>
+            </tr>
+
+            <tr>
+                <td>BL321</td>
+                <td>TP.HCM - Nha Trang</td>
+                <td>15:45</td>
+                <td>Sắp hết vé</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="4">Dữ liệu lịch bay được cập nhật trong ngày.</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+
+</html>

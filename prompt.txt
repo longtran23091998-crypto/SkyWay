@@ -1,0 +1,44 @@
+Đóng vai Frontend Developer.
+
+Đọc đoạn HTML hiện tại của hệ thống SkyWay Travel.
+
+Hãy phân tích:
+
+Các lỗi Semantic HTML.
+Các lỗi trải nghiệm người dùng (UX).
+Các trường thông tin còn thiếu trong Form đặt vé.
+Các lỗi trong cấu trúc Table lịch bay.
+
+Không sửa code ngay.
+Chỉ liệt kê các vấn đề.
+
+Đóng vai Frontend Developer, HTML5 Expert, UX Designer và QA Engineer.
+
+Tôi đang xây dựng hệ thống đặt vé máy bay SkyWay Travel.
+
+Hãy:
+
+Phân tích HTML cũ.
+Liệt kê các lỗi Semantic và UX.
+Thiết kế Form đặt vé chuẩn HTML5.
+Áp dụng:
+fieldset
+legend
+label
+required
+email
+tel
+date
+radio
+select
+Thiết kế bảng lịch bay chuẩn với:
+thead
+tbody
+tfoot
+Tạo ít nhất 5 chuyến bay.
+Có ít nhất 1 colspan.
+Có ít nhất 1 rowspan.
+Không sử dụng CSS.
+Không sử dụng JavaScript.
+
+Mục tiêu là tạo một Form đặt vé máy bay và Bảng lịch bay đúng chuẩn HTML5 Semantic.
